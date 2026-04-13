@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Moja pasja - Gry</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: radial-gradient(circle at top, #0f2027, #0b0f1a);
+        color: white;
+    }
+
+    header {
+        text-align: center;
+        padding: 60px 20px;
+        font-size: 36px;
+        font-weight: bold;
+        background: linear-gradient(90deg, rgba(0,212,255,0.2), rgba(255,0,150,0.15));
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    nav {
+        text-align: center;
+        background: rgba(0,0,0,0.85);
+        padding: 15px;
+        position: sticky;
+        top: 0;
+        backdrop-filter: blur(10px);
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #00d4ff;
+        text-shadow: 0 0 10px #00d4ff;
+    }
+
+    section {
+        padding: 50px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
+        padding: 25px;
+        border-radius: 18px;
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        color: #00d4ff;
+    }
+
+    /* ===== GRA ===== */
+    .game-card {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 18px;
+        padding: 20px;
+        margin: 30px 0;
+    }
+
+    .game-title {
+        font-size: 24px;
+        color: #00d4ff;
+        margin-bottom: 10px;
+    }
+
+    .game-images {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 15px;
+    }
+
+    .game-images img {
+        width: 32%;
+        min-width: 200px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+    .game-images img:hover {
+        transform: scale(1.03);
+    }
+
+    .game-text {
+        line-height: 1.6;
+        color: rgba(255,255,255,0.85);
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        background: rgba(0,0,0,0.9);
+        margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+        .game-images img {
+            width: 100%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    🎮 Moja pasja: Gry komputerowe
+</header>
+
+<nav>
+    <a href="#omnie">O mnie</a>
+    <a href="#dlaczego">Dlaczego</a>
+    <a href="#gry">Gry</a>
+</nav>
+
+<section id="omnie">
+    <div class="card">
+        <h2>O mnie</h2>
+        <p>Siema! Mam na imię Mateusz i gry komputerowe to moja największa pasja. Gram od kilku lat i traktuję to jako sposób na relaks, rozwój oraz kontakt ze znajomymi online. Najbardziej lubię gry, które wymagają refleksu, strategii i rywalizacji.</p>
+    </div>
+</section>
+
+<section id="dlaczego">
+    <div class="card">
+        <h2>Dlaczego lubię gry?</h2>
+        <p>Gry komputerowe to dla mnie coś więcej niż rozrywka. Dzięki nim mogę się odstresować, poprawiam refleks i uczę się szybkiego podejmowania decyzji. W grach online bardzo ważna jest też komunikacja i współpraca z innymi graczami.</p>
+    </div>
+</section>
+
+<section id="gry">
+
+    <div class="card">
+        <h2>🔥 Moje ulubione gry</h2>
+    </div>
+
+    <!-- EA FC 26 -->
+    <div class="game-card">
+        <div class="game-title">EA FC 26</div>
+
+        <div class="game-images">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/FIFA_logo.png">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Football_pitch.svg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Football_in_Bloomington%2C_Indiana_2009.jpg">
+        </div>
+
+        <div class="game-text">
+            EA FC 26 to gra piłkarska, która pozwala wcielić się w trenera lub zawodnika i rywalizować z graczami z całego świata. 
+            Najbardziej wciągającym trybem jest Ultimate Team, gdzie budujesz własny skład i ulepszasz drużynę. 
+            Każdy mecz wymaga koncentracji, dobrego ustawienia taktyki i szybkiego podejmowania decyzji. 
+            Gram w tę grę, ponieważ łączy moją pasję do piłki nożnej z rywalizacją online.
+        </div>
+    </div>
+
+    <!-- ROCKET LEAGUE -->
+    <div class="game-card">
+        <div class="game-title">Rocket League</div>
+
+        <div class="game-images">
+            <img src="https://upload.wikimedia.org/wikipedia/en/1/13/Rocket_League_coverart.jpg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Soccer_ball.svg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Car_icon_simple.png">
+        </div>
+
+        <div class="game-text">
+            Rocket League to wyjątkowa gra, która łączy piłkę nożną z samochodami. 
+            Gracze sterują autami i próbują strzelać gole do ogromnej bramki, wykonując przy tym spektakularne akrobacje w powietrzu. 
+            Gra jest bardzo szybka, dynamiczna i wymaga świetnego refleksu oraz kontroli pojazdu. 
+            Lubię Rocket League za emocje, nieprzewidywalność i ogromną satysfakcję po zdobyciu gola.
+        </div>
+    </div>
+
+    <!-- CS:GO -->
+    <div class="game-card">
+        <div class="game-title">CS:GO</div>
+
+        <div class="game-images">
+            <img src="https://upload.wikimedia.org/wikipedia/en/6/6e/CSGOcoverMarch2020.jpg">
+            <img src="https://www.corsair.com/pl/pl/explorer/gamer/gaming-pcs/counter-strike-2-system-requirements-and-recommended-specs/">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Teamwork_icon.svg">
+        </div>
+
+        <div class="game-text">
+            CS:GO to jedna z najbardziej popularnych strzelanek FPS na świecie. 
+            Gra skupia się na taktyce, precyzji i współpracy zespołowej. 
+            Każda runda jest inna i wymaga planowania oraz szybkiego reagowania na ruchy przeciwnika. 
+            Gram w CS:GO, bo rozwija refleks, uczy komunikacji i daje ogromną satysfakcję z wygranych rund.
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    Strona wykonana przez ucznia 👨‍💻
+</footer>
+
+</body>
+</html>
